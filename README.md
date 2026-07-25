@@ -40,8 +40,8 @@ A Streaming Lakehouse implementation on Databricks following the Medallion Archi
 * **Delta Lake Time Travel & Recovery:** Features historical record inspection (`VERSION AS OF` / `TIMESTAMP AS OF`) and table rollback via `RESTORE TABLE`.
 * **Performance Tuning:**
   * **Compaction & Z-Ordering:** Compacts small files and optimizes data layout on high-cardinality columns.
-  * **Liquid Clustering:** Configures flexible `CLUSTER BY` keys for query execution optimization.
-* **Governance & Security (Unity Catalog):** Implements Role-Based Access Control (RBAC) granting read-only permissions (`SELECT`, `USAGE`) to group `innowise` while restricting write operations (`INSERT`, `UPDATE`, `DELETE`).
+  * **Liquid Clustering:** Configures `CLUSTER BY` keys for query execution optimization.
+* **Governance & Security (Unity Catalog):** Implements Access Control granting read-only permissions (`SELECT`, `USAGE`) to group while restricting write operations (`INSERT`, `UPDATE`, `DELETE`).
 
 ---
 
